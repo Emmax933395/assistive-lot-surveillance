@@ -1,0 +1,2174 @@
+{
+  "fields": [
+    "id",
+    "chair",
+    "station",
+    "household",
+    "start",
+    "end",
+    "load"
+  ],
+  "key": "id",
+  "rows": [
+    {
+      "id": "B01-0",
+      "chair": "C01",
+      "station": "S2",
+      "household": "FAM01-0",
+      "start": "2026-05-05",
+      "end": "2026-05-09",
+      "load": "wet"
+    },
+    {
+      "id": "B01-1",
+      "chair": "C01",
+      "station": "S2",
+      "household": "FAM01-1",
+      "start": "2026-05-12",
+      "end": "2026-05-16",
+      "load": "heavy"
+    },
+    {
+      "id": "B01-2",
+      "chair": "C01",
+      "station": "S2",
+      "household": "FAM01-2",
+      "start": "2026-05-19",
+      "end": "2026-05-23",
+      "load": "normal"
+    },
+    {
+      "id": "B01-3",
+      "chair": "C01",
+      "station": "S2",
+      "household": "FAM01-0",
+      "start": "2026-05-26",
+      "end": "2026-05-30",
+      "load": "wet"
+    },
+    {
+      "id": "B01-4",
+      "chair": "C01",
+      "station": "S2",
+      "household": "FAM01-1",
+      "start": "2026-06-02",
+      "end": "2026-06-06",
+      "load": "heavy"
+    },
+    {
+      "id": "B01-5",
+      "chair": "C01",
+      "station": "S2",
+      "household": "FAM01-2",
+      "start": "2026-06-09",
+      "end": "2026-06-13",
+      "load": "normal"
+    },
+    {
+      "id": "B01-6",
+      "chair": "C01",
+      "station": "S2",
+      "household": "FAM01-0",
+      "start": "2026-06-16",
+      "end": "2026-06-20",
+      "load": "wet"
+    },
+    {
+      "id": "B01-7",
+      "chair": "C01",
+      "station": "S2",
+      "household": "FAM01-1",
+      "start": "2026-06-23",
+      "end": "2026-06-27",
+      "load": "heavy"
+    },
+    {
+      "id": "B02-0",
+      "chair": "C02",
+      "station": "S3",
+      "household": "FAM02-0",
+      "start": "2026-05-06",
+      "end": "2026-05-09",
+      "load": "heavy"
+    },
+    {
+      "id": "B02-1",
+      "chair": "C02",
+      "station": "S3",
+      "household": "FAM02-1",
+      "start": "2026-05-13",
+      "end": "2026-05-16",
+      "load": "normal"
+    },
+    {
+      "id": "B02-2",
+      "chair": "C02",
+      "station": "S3",
+      "household": "FAM02-2",
+      "start": "2026-05-20",
+      "end": "2026-05-23",
+      "load": "wet"
+    },
+    {
+      "id": "B02-3",
+      "chair": "C02",
+      "station": "S3",
+      "household": "FAM02-0",
+      "start": "2026-05-27",
+      "end": "2026-05-30",
+      "load": "heavy"
+    },
+    {
+      "id": "B02-4",
+      "chair": "C02",
+      "station": "S3",
+      "household": "FAM02-1",
+      "start": "2026-06-03",
+      "end": "2026-06-06",
+      "load": "normal"
+    },
+    {
+      "id": "B02-5",
+      "chair": "C02",
+      "station": "S3",
+      "household": "FAM02-2",
+      "start": "2026-06-10",
+      "end": "2026-06-13",
+      "load": "wet"
+    },
+    {
+      "id": "B02-6",
+      "chair": "C02",
+      "station": "S3",
+      "household": "FAM02-0",
+      "start": "2026-06-17",
+      "end": "2026-06-20",
+      "load": "heavy"
+    },
+    {
+      "id": "B02-7",
+      "chair": "C02",
+      "station": "S3",
+      "household": "FAM02-1",
+      "start": "2026-06-24",
+      "end": "",
+      "load": "normal"
+    },
+    {
+      "id": "B03-0",
+      "chair": "C03",
+      "station": "S1",
+      "household": "FAM03-0",
+      "start": "2026-05-04",
+      "end": "2026-05-08",
+      "load": "normal"
+    },
+    {
+      "id": "B03-1",
+      "chair": "C03",
+      "station": "S1",
+      "household": "FAM03-1",
+      "start": "2026-05-11",
+      "end": "2026-05-15",
+      "load": "wet"
+    },
+    {
+      "id": "B03-2",
+      "chair": "C03",
+      "station": "S1",
+      "household": "FAM03-2",
+      "start": "2026-05-18",
+      "end": "2026-05-22",
+      "load": "heavy"
+    },
+    {
+      "id": "B03-3",
+      "chair": "C03",
+      "station": "S1",
+      "household": "FAM03-0",
+      "start": "2026-05-25",
+      "end": "2026-05-29",
+      "load": "normal"
+    },
+    {
+      "id": "B03-4",
+      "chair": "C03",
+      "station": "S1",
+      "household": "FAM03-1",
+      "start": "2026-06-01",
+      "end": "2026-06-05",
+      "load": "wet"
+    },
+    {
+      "id": "B03-5",
+      "chair": "C03",
+      "station": "S1",
+      "household": "FAM03-2",
+      "start": "2026-06-08",
+      "end": "2026-06-12",
+      "load": "heavy"
+    },
+    {
+      "id": "B03-6",
+      "chair": "C03",
+      "station": "S1",
+      "household": "FAM03-0",
+      "start": "2026-06-15",
+      "end": "2026-06-19",
+      "load": "normal"
+    },
+    {
+      "id": "B03-7",
+      "chair": "C03",
+      "station": "S1",
+      "household": "FAM03-1",
+      "start": "2026-06-22",
+      "end": "2026-06-26",
+      "load": "wet"
+    },
+    {
+      "id": "B04-0",
+      "chair": "C04",
+      "station": "S2",
+      "household": "FAM04-0",
+      "start": "2026-05-05",
+      "end": "2026-05-08",
+      "load": "wet"
+    },
+    {
+      "id": "B04-1",
+      "chair": "C04",
+      "station": "S2",
+      "household": "FAM04-1",
+      "start": "2026-05-12",
+      "end": "2026-05-15",
+      "load": "heavy"
+    },
+    {
+      "id": "B04-2",
+      "chair": "C04",
+      "station": "S2",
+      "household": "FAM04-2",
+      "start": "2026-05-19",
+      "end": "2026-05-22",
+      "load": "normal"
+    },
+    {
+      "id": "B04-3",
+      "chair": "C04",
+      "station": "S2",
+      "household": "FAM04-0",
+      "start": "2026-05-26",
+      "end": "2026-05-29",
+      "load": "wet"
+    },
+    {
+      "id": "B04-4",
+      "chair": "C04",
+      "station": "S2",
+      "household": "FAM04-1",
+      "start": "2026-06-02",
+      "end": "2026-06-05",
+      "load": "heavy"
+    },
+    {
+      "id": "B04-5",
+      "chair": "C04",
+      "station": "S2",
+      "household": "FAM04-2",
+      "start": "2026-06-09",
+      "end": "2026-06-12",
+      "load": "normal"
+    },
+    {
+      "id": "B04-6",
+      "chair": "C04",
+      "station": "S2",
+      "household": "FAM04-0",
+      "start": "2026-06-16",
+      "end": "2026-06-19",
+      "load": "wet"
+    },
+    {
+      "id": "B04-7",
+      "chair": "C04",
+      "station": "S2",
+      "household": "FAM04-1",
+      "start": "2026-06-23",
+      "end": "2026-06-26",
+      "load": "heavy"
+    },
+    {
+      "id": "B05-0",
+      "chair": "C05",
+      "station": "S3",
+      "household": "FAM05-0",
+      "start": "2026-05-06",
+      "end": "2026-05-10",
+      "load": "heavy"
+    },
+    {
+      "id": "B05-1",
+      "chair": "C05",
+      "station": "S3",
+      "household": "FAM05-1",
+      "start": "2026-05-13",
+      "end": "2026-05-17",
+      "load": "normal"
+    },
+    {
+      "id": "B05-2",
+      "chair": "C05",
+      "station": "S3",
+      "household": "FAM05-2",
+      "start": "2026-05-20",
+      "end": "2026-05-24",
+      "load": "wet"
+    },
+    {
+      "id": "B05-3",
+      "chair": "C05",
+      "station": "S3",
+      "household": "FAM05-0",
+      "start": "2026-05-27",
+      "end": "2026-05-31",
+      "load": "heavy"
+    },
+    {
+      "id": "B05-4",
+      "chair": "C05",
+      "station": "S3",
+      "household": "FAM05-1",
+      "start": "2026-06-03",
+      "end": "2026-06-07",
+      "load": "normal"
+    },
+    {
+      "id": "B05-5",
+      "chair": "C05",
+      "station": "S3",
+      "household": "FAM05-2",
+      "start": "2026-06-10",
+      "end": "2026-06-14",
+      "load": "wet"
+    },
+    {
+      "id": "B05-6",
+      "chair": "C05",
+      "station": "S3",
+      "household": "FAM05-0",
+      "start": "2026-06-17",
+      "end": "2026-06-21",
+      "load": "heavy"
+    },
+    {
+      "id": "B05-7",
+      "chair": "C05",
+      "station": "S3",
+      "household": "FAM05-1",
+      "start": "2026-06-24",
+      "end": "",
+      "load": "normal"
+    },
+    {
+      "id": "B06-0",
+      "chair": "C06",
+      "station": "S1",
+      "household": "FAM06-0",
+      "start": "2026-05-04",
+      "end": "2026-05-07",
+      "load": "normal"
+    },
+    {
+      "id": "B06-1",
+      "chair": "C06",
+      "station": "S1",
+      "household": "FAM06-1",
+      "start": "2026-05-11",
+      "end": "2026-05-14",
+      "load": "wet"
+    },
+    {
+      "id": "B06-2",
+      "chair": "C06",
+      "station": "S1",
+      "household": "FAM06-2",
+      "start": "2026-05-18",
+      "end": "2026-05-21",
+      "load": "heavy"
+    },
+    {
+      "id": "B06-3",
+      "chair": "C06",
+      "station": "S1",
+      "household": "FAM06-0",
+      "start": "2026-05-25",
+      "end": "2026-05-28",
+      "load": "normal"
+    },
+    {
+      "id": "B06-4",
+      "chair": "C06",
+      "station": "S1",
+      "household": "FAM06-1",
+      "start": "2026-06-01",
+      "end": "2026-06-04",
+      "load": "wet"
+    },
+    {
+      "id": "B06-5",
+      "chair": "C06",
+      "station": "S1",
+      "household": "FAM06-2",
+      "start": "2026-06-08",
+      "end": "2026-06-11",
+      "load": "heavy"
+    },
+    {
+      "id": "B06-6",
+      "chair": "C06",
+      "station": "S1",
+      "household": "FAM06-0",
+      "start": "2026-06-15",
+      "end": "2026-06-18",
+      "load": "normal"
+    },
+    {
+      "id": "B06-7",
+      "chair": "C06",
+      "station": "S1",
+      "household": "FAM06-1",
+      "start": "2026-06-22",
+      "end": "2026-06-25",
+      "load": "wet"
+    },
+    {
+      "id": "B07-0",
+      "chair": "C07",
+      "station": "S2",
+      "household": "FAM07-0",
+      "start": "2026-05-05",
+      "end": "2026-05-09",
+      "load": "wet"
+    },
+    {
+      "id": "B07-1",
+      "chair": "C07",
+      "station": "S2",
+      "household": "FAM07-1",
+      "start": "2026-05-12",
+      "end": "2026-05-16",
+      "load": "heavy"
+    },
+    {
+      "id": "B07-2",
+      "chair": "C07",
+      "station": "S2",
+      "household": "FAM07-2",
+      "start": "2026-05-19",
+      "end": "2026-05-23",
+      "load": "normal"
+    },
+    {
+      "id": "B07-3",
+      "chair": "C07",
+      "station": "S2",
+      "household": "FAM07-0",
+      "start": "2026-05-26",
+      "end": "2026-05-30",
+      "load": "wet"
+    },
+    {
+      "id": "B07-4",
+      "chair": "C07",
+      "station": "S2",
+      "household": "FAM07-1",
+      "start": "2026-06-02",
+      "end": "2026-06-06",
+      "load": "heavy"
+    },
+    {
+      "id": "B07-5",
+      "chair": "C07",
+      "station": "S2",
+      "household": "FAM07-2",
+      "start": "2026-06-09",
+      "end": "2026-06-13",
+      "load": "normal"
+    },
+    {
+      "id": "B07-6",
+      "chair": "C07",
+      "station": "S2",
+      "household": "FAM07-0",
+      "start": "2026-06-16",
+      "end": "2026-06-20",
+      "load": "wet"
+    },
+    {
+      "id": "B07-7",
+      "chair": "C07",
+      "station": "S2",
+      "household": "FAM07-1",
+      "start": "2026-06-23",
+      "end": "2026-06-27",
+      "load": "heavy"
+    },
+    {
+      "id": "B08-0",
+      "chair": "C08",
+      "station": "S3",
+      "household": "FAM08-0",
+      "start": "2026-05-06",
+      "end": "2026-05-09",
+      "load": "heavy"
+    },
+    {
+      "id": "B08-1",
+      "chair": "C08",
+      "station": "S3",
+      "household": "FAM08-1",
+      "start": "2026-05-13",
+      "end": "2026-05-16",
+      "load": "normal"
+    },
+    {
+      "id": "B08-2",
+      "chair": "C08",
+      "station": "S3",
+      "household": "FAM08-2",
+      "start": "2026-05-20",
+      "end": "2026-05-23",
+      "load": "wet"
+    },
+    {
+      "id": "B08-3",
+      "chair": "C08",
+      "station": "S3",
+      "household": "FAM08-0",
+      "start": "2026-05-27",
+      "end": "2026-05-30",
+      "load": "heavy"
+    },
+    {
+      "id": "B08-4",
+      "chair": "C08",
+      "station": "S3",
+      "household": "FAM08-1",
+      "start": "2026-06-03",
+      "end": "2026-06-06",
+      "load": "normal"
+    },
+    {
+      "id": "B08-5",
+      "chair": "C08",
+      "station": "S3",
+      "household": "FAM08-2",
+      "start": "2026-06-10",
+      "end": "2026-06-13",
+      "load": "wet"
+    },
+    {
+      "id": "B08-6",
+      "chair": "C08",
+      "station": "S3",
+      "household": "FAM08-0",
+      "start": "2026-06-17",
+      "end": "2026-06-20",
+      "load": "heavy"
+    },
+    {
+      "id": "B08-7",
+      "chair": "C08",
+      "station": "S3",
+      "household": "FAM08-1",
+      "start": "2026-06-24",
+      "end": "2026-06-27",
+      "load": "normal"
+    },
+    {
+      "id": "B09-0",
+      "chair": "C09",
+      "station": "S1",
+      "household": "FAM09-0",
+      "start": "2026-05-04",
+      "end": "2026-05-08",
+      "load": "normal"
+    },
+    {
+      "id": "B09-1",
+      "chair": "C09",
+      "station": "S1",
+      "household": "FAM09-1",
+      "start": "2026-05-11",
+      "end": "2026-05-15",
+      "load": "wet"
+    },
+    {
+      "id": "B09-2",
+      "chair": "C09",
+      "station": "S1",
+      "household": "FAM09-2",
+      "start": "2026-05-18",
+      "end": "2026-05-22",
+      "load": "heavy"
+    },
+    {
+      "id": "B09-3",
+      "chair": "C09",
+      "station": "S1",
+      "household": "FAM09-0",
+      "start": "2026-05-25",
+      "end": "2026-05-29",
+      "load": "normal"
+    },
+    {
+      "id": "B09-4",
+      "chair": "C09",
+      "station": "S1",
+      "household": "FAM09-1",
+      "start": "2026-06-01",
+      "end": "2026-06-05",
+      "load": "wet"
+    },
+    {
+      "id": "B09-5",
+      "chair": "C09",
+      "station": "S1",
+      "household": "FAM09-2",
+      "start": "2026-06-08",
+      "end": "2026-06-12",
+      "load": "heavy"
+    },
+    {
+      "id": "B09-6",
+      "chair": "C09",
+      "station": "S1",
+      "household": "FAM09-0",
+      "start": "2026-06-15",
+      "end": "2026-06-19",
+      "load": "normal"
+    },
+    {
+      "id": "B09-7",
+      "chair": "C09",
+      "station": "S1",
+      "household": "FAM09-1",
+      "start": "2026-06-22",
+      "end": "2026-06-26",
+      "load": "wet"
+    },
+    {
+      "id": "B10-0",
+      "chair": "C10",
+      "station": "S2",
+      "household": "FAM10-0",
+      "start": "2026-05-05",
+      "end": "2026-05-08",
+      "load": "wet"
+    },
+    {
+      "id": "B10-1",
+      "chair": "C10",
+      "station": "S2",
+      "household": "FAM10-1",
+      "start": "2026-05-12",
+      "end": "2026-05-15",
+      "load": "heavy"
+    },
+    {
+      "id": "B10-2",
+      "chair": "C10",
+      "station": "S2",
+      "household": "FAM10-2",
+      "start": "2026-05-19",
+      "end": "2026-05-22",
+      "load": "normal"
+    },
+    {
+      "id": "B10-3",
+      "chair": "C10",
+      "station": "S2",
+      "household": "FAM10-0",
+      "start": "2026-05-26",
+      "end": "2026-05-29",
+      "load": "wet"
+    },
+    {
+      "id": "B10-4",
+      "chair": "C10",
+      "station": "S2",
+      "household": "FAM10-1",
+      "start": "2026-06-02",
+      "end": "2026-06-05",
+      "load": "heavy"
+    },
+    {
+      "id": "B10-5",
+      "chair": "C10",
+      "station": "S2",
+      "household": "FAM10-2",
+      "start": "2026-06-09",
+      "end": "2026-06-12",
+      "load": "normal"
+    },
+    {
+      "id": "B10-6",
+      "chair": "C10",
+      "station": "S2",
+      "household": "FAM10-0",
+      "start": "2026-06-16",
+      "end": "2026-06-19",
+      "load": "wet"
+    },
+    {
+      "id": "B10-7",
+      "chair": "C10",
+      "station": "S2",
+      "household": "FAM10-1",
+      "start": "2026-06-23",
+      "end": "2026-06-26",
+      "load": "heavy"
+    },
+    {
+      "id": "B11-0",
+      "chair": "C11",
+      "station": "S3",
+      "household": "FAM11-0",
+      "start": "2026-05-06",
+      "end": "2026-05-10",
+      "load": "heavy"
+    },
+    {
+      "id": "B11-1",
+      "chair": "C11",
+      "station": "S3",
+      "household": "FAM11-1",
+      "start": "2026-05-13",
+      "end": "2026-05-17",
+      "load": "normal"
+    },
+    {
+      "id": "B11-2",
+      "chair": "C11",
+      "station": "S3",
+      "household": "FAM11-2",
+      "start": "2026-05-20",
+      "end": "2026-05-24",
+      "load": "wet"
+    },
+    {
+      "id": "B11-3",
+      "chair": "C11",
+      "station": "S3",
+      "household": "FAM11-0",
+      "start": "2026-05-27",
+      "end": "2026-05-31",
+      "load": "heavy"
+    },
+    {
+      "id": "B11-4",
+      "chair": "C11",
+      "station": "S3",
+      "household": "FAM11-1",
+      "start": "2026-06-03",
+      "end": "2026-06-07",
+      "load": "normal"
+    },
+    {
+      "id": "B11-5",
+      "chair": "C11",
+      "station": "S3",
+      "household": "FAM11-2",
+      "start": "2026-06-10",
+      "end": "2026-06-14",
+      "load": "wet"
+    },
+    {
+      "id": "B11-6",
+      "chair": "C11",
+      "station": "S3",
+      "household": "FAM11-0",
+      "start": "2026-06-17",
+      "end": "2026-06-21",
+      "load": "heavy"
+    },
+    {
+      "id": "B11-7",
+      "chair": "C11",
+      "station": "S3",
+      "household": "FAM11-1",
+      "start": "2026-06-24",
+      "end": "2026-06-28",
+      "load": "normal"
+    },
+    {
+      "id": "B12-0",
+      "chair": "C12",
+      "station": "S1",
+      "household": "FAM12-0",
+      "start": "2026-05-04",
+      "end": "2026-05-07",
+      "load": "normal"
+    },
+    {
+      "id": "B12-1",
+      "chair": "C12",
+      "station": "S1",
+      "household": "FAM12-1",
+      "start": "2026-05-11",
+      "end": "2026-05-14",
+      "load": "wet"
+    },
+    {
+      "id": "B12-2",
+      "chair": "C12",
+      "station": "S1",
+      "household": "FAM12-2",
+      "start": "2026-05-18",
+      "end": "2026-05-21",
+      "load": "heavy"
+    },
+    {
+      "id": "B12-3",
+      "chair": "C12",
+      "station": "S1",
+      "household": "FAM12-0",
+      "start": "2026-05-25",
+      "end": "2026-05-28",
+      "load": "normal"
+    },
+    {
+      "id": "B12-4",
+      "chair": "C12",
+      "station": "S1",
+      "household": "FAM12-1",
+      "start": "2026-06-01",
+      "end": "2026-06-04",
+      "load": "wet"
+    },
+    {
+      "id": "B12-5",
+      "chair": "C12",
+      "station": "S1",
+      "household": "FAM12-2",
+      "start": "2026-06-08",
+      "end": "2026-06-11",
+      "load": "heavy"
+    },
+    {
+      "id": "B12-6",
+      "chair": "C12",
+      "station": "S1",
+      "household": "FAM12-0",
+      "start": "2026-06-15",
+      "end": "2026-06-18",
+      "load": "normal"
+    },
+    {
+      "id": "B12-7",
+      "chair": "C12",
+      "station": "S1",
+      "household": "FAM12-1",
+      "start": "2026-06-22",
+      "end": "2026-06-25",
+      "load": "wet"
+    },
+    {
+      "id": "B13-0",
+      "chair": "C13",
+      "station": "S2",
+      "household": "FAM13-0",
+      "start": "2026-05-05",
+      "end": "2026-05-09",
+      "load": "wet"
+    },
+    {
+      "id": "B13-1",
+      "chair": "C13",
+      "station": "S2",
+      "household": "FAM13-1",
+      "start": "2026-05-12",
+      "end": "2026-05-16",
+      "load": "heavy"
+    },
+    {
+      "id": "B13-2",
+      "chair": "C13",
+      "station": "S2",
+      "household": "FAM13-2",
+      "start": "2026-05-19",
+      "end": "2026-05-23",
+      "load": "normal"
+    },
+    {
+      "id": "B13-3",
+      "chair": "C13",
+      "station": "S2",
+      "household": "FAM13-0",
+      "start": "2026-05-26",
+      "end": "2026-05-30",
+      "load": "wet"
+    },
+    {
+      "id": "B13-4",
+      "chair": "C13",
+      "station": "S2",
+      "household": "FAM13-1",
+      "start": "2026-06-02",
+      "end": "2026-06-06",
+      "load": "heavy"
+    },
+    {
+      "id": "B13-5",
+      "chair": "C13",
+      "station": "S2",
+      "household": "FAM13-2",
+      "start": "2026-06-09",
+      "end": "2026-06-13",
+      "load": "normal"
+    },
+    {
+      "id": "B13-6",
+      "chair": "C13",
+      "station": "S2",
+      "household": "FAM13-0",
+      "start": "2026-06-16",
+      "end": "2026-06-20",
+      "load": "wet"
+    },
+    {
+      "id": "B13-7",
+      "chair": "C13",
+      "station": "S2",
+      "household": "FAM13-1",
+      "start": "2026-06-23",
+      "end": "2026-06-27",
+      "load": "heavy"
+    },
+    {
+      "id": "B14-0",
+      "chair": "C14",
+      "station": "S3",
+      "household": "FAM14-0",
+      "start": "2026-05-06",
+      "end": "2026-05-09",
+      "load": "heavy"
+    },
+    {
+      "id": "B14-1",
+      "chair": "C14",
+      "station": "S3",
+      "household": "FAM14-1",
+      "start": "2026-05-13",
+      "end": "2026-05-16",
+      "load": "normal"
+    },
+    {
+      "id": "B14-2",
+      "chair": "C14",
+      "station": "S3",
+      "household": "FAM14-2",
+      "start": "2026-05-20",
+      "end": "2026-05-23",
+      "load": "wet"
+    },
+    {
+      "id": "B14-3",
+      "chair": "C14",
+      "station": "S3",
+      "household": "FAM14-0",
+      "start": "2026-05-27",
+      "end": "2026-05-30",
+      "load": "heavy"
+    },
+    {
+      "id": "B14-4",
+      "chair": "C14",
+      "station": "S3",
+      "household": "FAM14-1",
+      "start": "2026-06-03",
+      "end": "2026-06-06",
+      "load": "normal"
+    },
+    {
+      "id": "B14-5",
+      "chair": "C14",
+      "station": "S3",
+      "household": "FAM14-2",
+      "start": "2026-06-10",
+      "end": "2026-06-13",
+      "load": "wet"
+    },
+    {
+      "id": "B14-6",
+      "chair": "C14",
+      "station": "S3",
+      "household": "FAM14-0",
+      "start": "2026-06-17",
+      "end": "2026-06-20",
+      "load": "heavy"
+    },
+    {
+      "id": "B14-7",
+      "chair": "C14",
+      "station": "S3",
+      "household": "FAM14-1",
+      "start": "2026-06-24",
+      "end": "",
+      "load": "normal"
+    },
+    {
+      "id": "B15-0",
+      "chair": "C15",
+      "station": "S1",
+      "household": "FAM15-0",
+      "start": "2026-05-04",
+      "end": "2026-05-08",
+      "load": "normal"
+    },
+    {
+      "id": "B15-1",
+      "chair": "C15",
+      "station": "S1",
+      "household": "FAM15-1",
+      "start": "2026-05-11",
+      "end": "2026-05-15",
+      "load": "wet"
+    },
+    {
+      "id": "B15-2",
+      "chair": "C15",
+      "station": "S1",
+      "household": "FAM15-2",
+      "start": "2026-05-18",
+      "end": "2026-05-22",
+      "load": "heavy"
+    },
+    {
+      "id": "B15-3",
+      "chair": "C15",
+      "station": "S1",
+      "household": "FAM15-0",
+      "start": "2026-05-25",
+      "end": "2026-05-29",
+      "load": "normal"
+    },
+    {
+      "id": "B15-4",
+      "chair": "C15",
+      "station": "S1",
+      "household": "FAM15-1",
+      "start": "2026-06-01",
+      "end": "2026-06-05",
+      "load": "wet"
+    },
+    {
+      "id": "B15-5",
+      "chair": "C15",
+      "station": "S1",
+      "household": "FAM15-2",
+      "start": "2026-06-08",
+      "end": "2026-06-12",
+      "load": "heavy"
+    },
+    {
+      "id": "B15-6",
+      "chair": "C15",
+      "station": "S1",
+      "household": "FAM15-0",
+      "start": "2026-06-15",
+      "end": "2026-06-19",
+      "load": "normal"
+    },
+    {
+      "id": "B15-7",
+      "chair": "C15",
+      "station": "S1",
+      "household": "FAM15-1",
+      "start": "2026-06-22",
+      "end": "2026-06-26",
+      "load": "wet"
+    },
+    {
+      "id": "B16-0",
+      "chair": "C16",
+      "station": "S2",
+      "household": "FAM16-0",
+      "start": "2026-05-05",
+      "end": "2026-05-08",
+      "load": "wet"
+    },
+    {
+      "id": "B16-1",
+      "chair": "C16",
+      "station": "S2",
+      "household": "FAM16-1",
+      "start": "2026-05-12",
+      "end": "2026-05-15",
+      "load": "heavy"
+    },
+    {
+      "id": "B16-2",
+      "chair": "C16",
+      "station": "S2",
+      "household": "FAM16-2",
+      "start": "2026-05-19",
+      "end": "2026-05-22",
+      "load": "normal"
+    },
+    {
+      "id": "B16-3",
+      "chair": "C16",
+      "station": "S2",
+      "household": "FAM16-0",
+      "start": "2026-05-26",
+      "end": "2026-05-29",
+      "load": "wet"
+    },
+    {
+      "id": "B16-4",
+      "chair": "C16",
+      "station": "S2",
+      "household": "FAM16-1",
+      "start": "2026-06-02",
+      "end": "2026-06-05",
+      "load": "heavy"
+    },
+    {
+      "id": "B16-5",
+      "chair": "C16",
+      "station": "S2",
+      "household": "FAM16-2",
+      "start": "2026-06-09",
+      "end": "2026-06-12",
+      "load": "normal"
+    },
+    {
+      "id": "B16-6",
+      "chair": "C16",
+      "station": "S2",
+      "household": "FAM16-0",
+      "start": "2026-06-16",
+      "end": "2026-06-19",
+      "load": "wet"
+    },
+    {
+      "id": "B16-7",
+      "chair": "C16",
+      "station": "S2",
+      "household": "FAM16-1",
+      "start": "2026-06-23",
+      "end": "2026-06-26",
+      "load": "heavy"
+    },
+    {
+      "id": "B17-0",
+      "chair": "C17",
+      "station": "S3",
+      "household": "FAM17-0",
+      "start": "2026-05-06",
+      "end": "2026-05-10",
+      "load": "heavy"
+    },
+    {
+      "id": "B17-1",
+      "chair": "C17",
+      "station": "S3",
+      "household": "FAM17-1",
+      "start": "2026-05-13",
+      "end": "2026-05-17",
+      "load": "normal"
+    },
+    {
+      "id": "B17-2",
+      "chair": "C17",
+      "station": "S3",
+      "household": "FAM17-2",
+      "start": "2026-05-20",
+      "end": "2026-05-24",
+      "load": "wet"
+    },
+    {
+      "id": "B17-3",
+      "chair": "C17",
+      "station": "S3",
+      "household": "FAM17-0",
+      "start": "2026-05-27",
+      "end": "2026-05-31",
+      "load": "heavy"
+    },
+    {
+      "id": "B17-4",
+      "chair": "C17",
+      "station": "S3",
+      "household": "FAM17-1",
+      "start": "2026-06-03",
+      "end": "2026-06-07",
+      "load": "normal"
+    },
+    {
+      "id": "B17-5",
+      "chair": "C17",
+      "station": "S3",
+      "household": "FAM17-2",
+      "start": "2026-06-10",
+      "end": "2026-06-14",
+      "load": "wet"
+    },
+    {
+      "id": "B17-6",
+      "chair": "C17",
+      "station": "S3",
+      "household": "FAM17-0",
+      "start": "2026-06-17",
+      "end": "2026-06-21",
+      "load": "heavy"
+    },
+    {
+      "id": "B17-7",
+      "chair": "C17",
+      "station": "S3",
+      "household": "FAM17-1",
+      "start": "2026-06-24",
+      "end": "2026-06-28",
+      "load": "normal"
+    },
+    {
+      "id": "B18-0",
+      "chair": "C18",
+      "station": "S1",
+      "household": "FAM18-0",
+      "start": "2026-05-04",
+      "end": "2026-05-07",
+      "load": "normal"
+    },
+    {
+      "id": "B18-1",
+      "chair": "C18",
+      "station": "S1",
+      "household": "FAM18-1",
+      "start": "2026-05-11",
+      "end": "2026-05-14",
+      "load": "wet"
+    },
+    {
+      "id": "B18-2",
+      "chair": "C18",
+      "station": "S1",
+      "household": "FAM18-2",
+      "start": "2026-05-18",
+      "end": "2026-05-21",
+      "load": "heavy"
+    },
+    {
+      "id": "B18-3",
+      "chair": "C18",
+      "station": "S1",
+      "household": "FAM18-0",
+      "start": "2026-05-25",
+      "end": "2026-05-28",
+      "load": "normal"
+    },
+    {
+      "id": "B18-4",
+      "chair": "C18",
+      "station": "S1",
+      "household": "FAM18-1",
+      "start": "2026-06-01",
+      "end": "2026-06-04",
+      "load": "wet"
+    },
+    {
+      "id": "B18-5",
+      "chair": "C18",
+      "station": "S1",
+      "household": "FAM18-2",
+      "start": "2026-06-08",
+      "end": "2026-06-11",
+      "load": "heavy"
+    },
+    {
+      "id": "B18-6",
+      "chair": "C18",
+      "station": "S1",
+      "household": "FAM18-0",
+      "start": "2026-06-15",
+      "end": "2026-06-18",
+      "load": "normal"
+    },
+    {
+      "id": "B18-7",
+      "chair": "C18",
+      "station": "S1",
+      "household": "FAM18-1",
+      "start": "2026-06-22",
+      "end": "2026-06-25",
+      "load": "wet"
+    },
+    {
+      "id": "B19-0",
+      "chair": "C19",
+      "station": "S2",
+      "household": "FAM19-0",
+      "start": "2026-05-05",
+      "end": "2026-05-09",
+      "load": "wet"
+    },
+    {
+      "id": "B19-1",
+      "chair": "C19",
+      "station": "S2",
+      "household": "FAM19-1",
+      "start": "2026-05-12",
+      "end": "2026-05-16",
+      "load": "heavy"
+    },
+    {
+      "id": "B19-2",
+      "chair": "C19",
+      "station": "S2",
+      "household": "FAM19-2",
+      "start": "2026-05-19",
+      "end": "2026-05-23",
+      "load": "normal"
+    },
+    {
+      "id": "B19-3",
+      "chair": "C19",
+      "station": "S2",
+      "household": "FAM19-0",
+      "start": "2026-05-26",
+      "end": "2026-05-30",
+      "load": "wet"
+    },
+    {
+      "id": "B19-4",
+      "chair": "C19",
+      "station": "S2",
+      "household": "FAM19-1",
+      "start": "2026-06-02",
+      "end": "2026-06-06",
+      "load": "heavy"
+    },
+    {
+      "id": "B19-5",
+      "chair": "C19",
+      "station": "S2",
+      "household": "FAM19-2",
+      "start": "2026-06-09",
+      "end": "2026-06-13",
+      "load": "normal"
+    },
+    {
+      "id": "B19-6",
+      "chair": "C19",
+      "station": "S2",
+      "household": "FAM19-0",
+      "start": "2026-06-16",
+      "end": "2026-06-20",
+      "load": "wet"
+    },
+    {
+      "id": "B19-7",
+      "chair": "C19",
+      "station": "S2",
+      "household": "FAM19-1",
+      "start": "2026-06-23",
+      "end": "2026-06-27",
+      "load": "heavy"
+    },
+    {
+      "id": "B20-0",
+      "chair": "C20",
+      "station": "S3",
+      "household": "FAM20-0",
+      "start": "2026-05-06",
+      "end": "2026-05-09",
+      "load": "heavy"
+    },
+    {
+      "id": "B20-1",
+      "chair": "C20",
+      "station": "S3",
+      "household": "FAM20-1",
+      "start": "2026-05-13",
+      "end": "2026-05-16",
+      "load": "normal"
+    },
+    {
+      "id": "B20-2",
+      "chair": "C20",
+      "station": "S3",
+      "household": "FAM20-2",
+      "start": "2026-05-20",
+      "end": "2026-05-23",
+      "load": "wet"
+    },
+    {
+      "id": "B20-3",
+      "chair": "C20",
+      "station": "S3",
+      "household": "FAM20-0",
+      "start": "2026-05-27",
+      "end": "2026-05-30",
+      "load": "heavy"
+    },
+    {
+      "id": "B20-4",
+      "chair": "C20",
+      "station": "S3",
+      "household": "FAM20-1",
+      "start": "2026-06-03",
+      "end": "2026-06-06",
+      "load": "normal"
+    },
+    {
+      "id": "B20-5",
+      "chair": "C20",
+      "station": "S3",
+      "household": "FAM20-2",
+      "start": "2026-06-10",
+      "end": "2026-06-13",
+      "load": "wet"
+    },
+    {
+      "id": "B20-6",
+      "chair": "C20",
+      "station": "S3",
+      "household": "FAM20-0",
+      "start": "2026-06-17",
+      "end": "2026-06-20",
+      "load": "heavy"
+    },
+    {
+      "id": "B20-7",
+      "chair": "C20",
+      "station": "S3",
+      "household": "FAM20-1",
+      "start": "2026-06-24",
+      "end": "2026-06-27",
+      "load": "normal"
+    },
+    {
+      "id": "B21-0",
+      "chair": "C21",
+      "station": "S1",
+      "household": "FAM21-0",
+      "start": "2026-05-04",
+      "end": "2026-05-08",
+      "load": "normal"
+    },
+    {
+      "id": "B21-1",
+      "chair": "C21",
+      "station": "S1",
+      "household": "FAM21-1",
+      "start": "2026-05-11",
+      "end": "2026-05-15",
+      "load": "wet"
+    },
+    {
+      "id": "B21-2",
+      "chair": "C21",
+      "station": "S1",
+      "household": "FAM21-2",
+      "start": "2026-05-18",
+      "end": "2026-05-22",
+      "load": "heavy"
+    },
+    {
+      "id": "B21-3",
+      "chair": "C21",
+      "station": "S1",
+      "household": "FAM21-0",
+      "start": "2026-05-25",
+      "end": "2026-05-29",
+      "load": "normal"
+    },
+    {
+      "id": "B21-4",
+      "chair": "C21",
+      "station": "S1",
+      "household": "FAM21-1",
+      "start": "2026-06-01",
+      "end": "2026-06-05",
+      "load": "wet"
+    },
+    {
+      "id": "B21-5",
+      "chair": "C21",
+      "station": "S1",
+      "household": "FAM21-2",
+      "start": "2026-06-08",
+      "end": "2026-06-12",
+      "load": "heavy"
+    },
+    {
+      "id": "B21-6",
+      "chair": "C21",
+      "station": "S1",
+      "household": "FAM21-0",
+      "start": "2026-06-15",
+      "end": "2026-06-19",
+      "load": "normal"
+    },
+    {
+      "id": "B21-7",
+      "chair": "C21",
+      "station": "S1",
+      "household": "FAM21-1",
+      "start": "2026-06-22",
+      "end": "2026-06-26",
+      "load": "wet"
+    },
+    {
+      "id": "B22-0",
+      "chair": "C22",
+      "station": "S2",
+      "household": "FAM22-0",
+      "start": "2026-05-05",
+      "end": "2026-05-08",
+      "load": "wet"
+    },
+    {
+      "id": "B22-1",
+      "chair": "C22",
+      "station": "S2",
+      "household": "FAM22-1",
+      "start": "2026-05-12",
+      "end": "2026-05-15",
+      "load": "heavy"
+    },
+    {
+      "id": "B22-2",
+      "chair": "C22",
+      "station": "S2",
+      "household": "FAM22-2",
+      "start": "2026-05-19",
+      "end": "2026-05-22",
+      "load": "normal"
+    },
+    {
+      "id": "B22-3",
+      "chair": "C22",
+      "station": "S2",
+      "household": "FAM22-0",
+      "start": "2026-05-26",
+      "end": "2026-05-29",
+      "load": "wet"
+    },
+    {
+      "id": "B22-4",
+      "chair": "C22",
+      "station": "S2",
+      "household": "FAM22-1",
+      "start": "2026-06-02",
+      "end": "2026-06-05",
+      "load": "heavy"
+    },
+    {
+      "id": "B22-5",
+      "chair": "C22",
+      "station": "S2",
+      "household": "FAM22-2",
+      "start": "2026-06-09",
+      "end": "2026-06-12",
+      "load": "normal"
+    },
+    {
+      "id": "B22-6",
+      "chair": "C22",
+      "station": "S2",
+      "household": "FAM22-0",
+      "start": "2026-06-16",
+      "end": "",
+      "load": "wet"
+    },
+    {
+      "id": "B22-7",
+      "chair": "C22",
+      "station": "S2",
+      "household": "FAM22-1",
+      "start": "2026-06-23",
+      "end": "2026-06-26",
+      "load": "heavy"
+    },
+    {
+      "id": "B23-0",
+      "chair": "C23",
+      "station": "S3",
+      "household": "FAM23-0",
+      "start": "2026-05-06",
+      "end": "2026-05-10",
+      "load": "heavy"
+    },
+    {
+      "id": "B23-1",
+      "chair": "C23",
+      "station": "S3",
+      "household": "FAM23-1",
+      "start": "2026-05-13",
+      "end": "2026-05-17",
+      "load": "normal"
+    },
+    {
+      "id": "B23-2",
+      "chair": "C23",
+      "station": "S3",
+      "household": "FAM23-2",
+      "start": "2026-05-20",
+      "end": "2026-05-24",
+      "load": "wet"
+    },
+    {
+      "id": "B23-3",
+      "chair": "C23",
+      "station": "S3",
+      "household": "FAM23-0",
+      "start": "2026-05-27",
+      "end": "2026-05-31",
+      "load": "heavy"
+    },
+    {
+      "id": "B23-4",
+      "chair": "C23",
+      "station": "S3",
+      "household": "FAM23-1",
+      "start": "2026-06-03",
+      "end": "2026-06-07",
+      "load": "normal"
+    },
+    {
+      "id": "B23-5",
+      "chair": "C23",
+      "station": "S3",
+      "household": "FAM23-2",
+      "start": "2026-06-10",
+      "end": "2026-06-14",
+      "load": "wet"
+    },
+    {
+      "id": "B23-6",
+      "chair": "C23",
+      "station": "S3",
+      "household": "FAM23-0",
+      "start": "2026-06-17",
+      "end": "2026-06-21",
+      "load": "heavy"
+    },
+    {
+      "id": "B23-7",
+      "chair": "C23",
+      "station": "S3",
+      "household": "FAM23-1",
+      "start": "2026-06-24",
+      "end": "2026-06-28",
+      "load": "normal"
+    },
+    {
+      "id": "B24-0",
+      "chair": "C24",
+      "station": "S1",
+      "household": "FAM24-0",
+      "start": "2026-05-04",
+      "end": "2026-05-07",
+      "load": "normal"
+    },
+    {
+      "id": "B24-1",
+      "chair": "C24",
+      "station": "S1",
+      "household": "FAM24-1",
+      "start": "2026-05-11",
+      "end": "2026-05-14",
+      "load": "wet"
+    },
+    {
+      "id": "B24-2",
+      "chair": "C24",
+      "station": "S1",
+      "household": "FAM24-2",
+      "start": "2026-05-18",
+      "end": "2026-05-21",
+      "load": "heavy"
+    },
+    {
+      "id": "B24-3",
+      "chair": "C24",
+      "station": "S1",
+      "household": "FAM24-0",
+      "start": "2026-05-25",
+      "end": "2026-05-28",
+      "load": "normal"
+    },
+    {
+      "id": "B24-4",
+      "chair": "C24",
+      "station": "S1",
+      "household": "FAM24-1",
+      "start": "2026-06-01",
+      "end": "2026-06-04",
+      "load": "wet"
+    },
+    {
+      "id": "B24-5",
+      "chair": "C24",
+      "station": "S1",
+      "household": "FAM24-2",
+      "start": "2026-06-08",
+      "end": "2026-06-11",
+      "load": "heavy"
+    },
+    {
+      "id": "B24-6",
+      "chair": "C24",
+      "station": "S1",
+      "household": "FAM24-0",
+      "start": "2026-06-15",
+      "end": "2026-06-18",
+      "load": "normal"
+    },
+    {
+      "id": "B24-7",
+      "chair": "C24",
+      "station": "S1",
+      "household": "FAM24-1",
+      "start": "2026-06-22",
+      "end": "2026-06-25",
+      "load": "wet"
+    },
+    {
+      "id": "B25-0",
+      "chair": "C25",
+      "station": "S2",
+      "household": "FAM25-0",
+      "start": "2026-05-05",
+      "end": "2026-05-09",
+      "load": "wet"
+    },
+    {
+      "id": "B25-1",
+      "chair": "C25",
+      "station": "S2",
+      "household": "FAM25-1",
+      "start": "2026-05-12",
+      "end": "2026-05-16",
+      "load": "heavy"
+    },
+    {
+      "id": "B25-2",
+      "chair": "C25",
+      "station": "S2",
+      "household": "FAM25-2",
+      "start": "2026-05-19",
+      "end": "2026-05-23",
+      "load": "normal"
+    },
+    {
+      "id": "B25-3",
+      "chair": "C25",
+      "station": "S2",
+      "household": "FAM25-0",
+      "start": "2026-05-26",
+      "end": "2026-05-30",
+      "load": "wet"
+    },
+    {
+      "id": "B25-4",
+      "chair": "C25",
+      "station": "S2",
+      "household": "FAM25-1",
+      "start": "2026-06-02",
+      "end": "2026-06-06",
+      "load": "heavy"
+    },
+    {
+      "id": "B25-5",
+      "chair": "C25",
+      "station": "S2",
+      "household": "FAM25-2",
+      "start": "2026-06-09",
+      "end": "2026-06-13",
+      "load": "normal"
+    },
+    {
+      "id": "B25-6",
+      "chair": "C25",
+      "station": "S2",
+      "household": "FAM25-0",
+      "start": "2026-06-16",
+      "end": "2026-06-20",
+      "load": "wet"
+    },
+    {
+      "id": "B25-7",
+      "chair": "C25",
+      "station": "S2",
+      "household": "FAM25-1",
+      "start": "2026-06-23",
+      "end": "2026-06-27",
+      "load": "heavy"
+    },
+    {
+      "id": "B26-0",
+      "chair": "C26",
+      "station": "S3",
+      "household": "FAM26-0",
+      "start": "2026-05-06",
+      "end": "2026-05-09",
+      "load": "heavy"
+    },
+    {
+      "id": "B26-1",
+      "chair": "C26",
+      "station": "S3",
+      "household": "FAM26-1",
+      "start": "2026-05-13",
+      "end": "2026-05-16",
+      "load": "normal"
+    },
+    {
+      "id": "B26-2",
+      "chair": "C26",
+      "station": "S3",
+      "household": "FAM26-2",
+      "start": "2026-05-20",
+      "end": "2026-05-23",
+      "load": "wet"
+    },
+    {
+      "id": "B26-3",
+      "chair": "C26",
+      "station": "S3",
+      "household": "FAM26-0",
+      "start": "2026-05-27",
+      "end": "2026-05-30",
+      "load": "heavy"
+    },
+    {
+      "id": "B26-4",
+      "chair": "C26",
+      "station": "S3",
+      "household": "FAM26-1",
+      "start": "2026-06-03",
+      "end": "2026-06-06",
+      "load": "normal"
+    },
+    {
+      "id": "B26-5",
+      "chair": "C26",
+      "station": "S3",
+      "household": "FAM26-2",
+      "start": "2026-06-10",
+      "end": "2026-06-13",
+      "load": "wet"
+    },
+    {
+      "id": "B26-6",
+      "chair": "C26",
+      "station": "S3",
+      "household": "FAM26-0",
+      "start": "2026-06-17",
+      "end": "2026-06-20",
+      "load": "heavy"
+    },
+    {
+      "id": "B26-7",
+      "chair": "C26",
+      "station": "S3",
+      "household": "FAM26-1",
+      "start": "2026-06-24",
+      "end": "2026-06-27",
+      "load": "normal"
+    },
+    {
+      "id": "B27-0",
+      "chair": "C27",
+      "station": "S1",
+      "household": "FAM27-0",
+      "start": "2026-05-04",
+      "end": "2026-05-08",
+      "load": "normal"
+    },
+    {
+      "id": "B27-1",
+      "chair": "C27",
+      "station": "S1",
+      "household": "FAM27-1",
+      "start": "2026-05-11",
+      "end": "2026-05-15",
+      "load": "wet"
+    },
+    {
+      "id": "B27-2",
+      "chair": "C27",
+      "station": "S1",
+      "household": "FAM27-2",
+      "start": "2026-05-18",
+      "end": "2026-05-22",
+      "load": "heavy"
+    },
+    {
+      "id": "B27-3",
+      "chair": "C27",
+      "station": "S1",
+      "household": "FAM27-0",
+      "start": "2026-05-25",
+      "end": "2026-05-29",
+      "load": "normal"
+    },
+    {
+      "id": "B27-4",
+      "chair": "C27",
+      "station": "S1",
+      "household": "FAM27-1",
+      "start": "2026-06-01",
+      "end": "2026-06-05",
+      "load": "wet"
+    },
+    {
+      "id": "B27-5",
+      "chair": "C27",
+      "station": "S1",
+      "household": "FAM27-2",
+      "start": "2026-06-08",
+      "end": "2026-06-12",
+      "load": "heavy"
+    },
+    {
+      "id": "B27-6",
+      "chair": "C27",
+      "station": "S1",
+      "household": "FAM27-0",
+      "start": "2026-06-15",
+      "end": "2026-06-19",
+      "load": "normal"
+    },
+    {
+      "id": "B27-7",
+      "chair": "C27",
+      "station": "S1",
+      "household": "FAM27-1",
+      "start": "2026-06-22",
+      "end": "2026-06-26",
+      "load": "wet"
+    },
+    {
+      "id": "B28-0",
+      "chair": "C28",
+      "station": "S2",
+      "household": "FAM28-0",
+      "start": "2026-05-05",
+      "end": "2026-05-08",
+      "load": "wet"
+    },
+    {
+      "id": "B28-1",
+      "chair": "C28",
+      "station": "S2",
+      "household": "FAM28-1",
+      "start": "2026-05-12",
+      "end": "2026-05-15",
+      "load": "heavy"
+    },
+    {
+      "id": "B28-2",
+      "chair": "C28",
+      "station": "S2",
+      "household": "FAM28-2",
+      "start": "2026-05-19",
+      "end": "2026-05-22",
+      "load": "normal"
+    },
+    {
+      "id": "B28-3",
+      "chair": "C28",
+      "station": "S2",
+      "household": "FAM28-0",
+      "start": "2026-05-26",
+      "end": "2026-05-29",
+      "load": "wet"
+    },
+    {
+      "id": "B28-4",
+      "chair": "C28",
+      "station": "S2",
+      "household": "FAM28-1",
+      "start": "2026-06-02",
+      "end": "2026-06-05",
+      "load": "heavy"
+    },
+    {
+      "id": "B28-5",
+      "chair": "C28",
+      "station": "S2",
+      "household": "FAM28-2",
+      "start": "2026-06-09",
+      "end": "2026-06-12",
+      "load": "normal"
+    },
+    {
+      "id": "B28-6",
+      "chair": "C28",
+      "station": "S2",
+      "household": "FAM28-0",
+      "start": "2026-06-16",
+      "end": "2026-06-19",
+      "load": "wet"
+    },
+    {
+      "id": "B28-7",
+      "chair": "C28",
+      "station": "S2",
+      "household": "FAM28-1",
+      "start": "2026-06-23",
+      "end": "2026-06-26",
+      "load": "heavy"
+    },
+    {
+      "id": "B29-0",
+      "chair": "C29",
+      "station": "S3",
+      "household": "FAM29-0",
+      "start": "2026-05-06",
+      "end": "2026-05-10",
+      "load": "heavy"
+    },
+    {
+      "id": "B29-1",
+      "chair": "C29",
+      "station": "S3",
+      "household": "FAM29-1",
+      "start": "2026-05-13",
+      "end": "2026-05-17",
+      "load": "normal"
+    },
+    {
+      "id": "B29-2",
+      "chair": "C29",
+      "station": "S3",
+      "household": "FAM29-2",
+      "start": "2026-05-20",
+      "end": "2026-05-24",
+      "load": "wet"
+    },
+    {
+      "id": "B29-3",
+      "chair": "C29",
+      "station": "S3",
+      "household": "FAM29-0",
+      "start": "2026-05-27",
+      "end": "2026-05-31",
+      "load": "heavy"
+    },
+    {
+      "id": "B29-4",
+      "chair": "C29",
+      "station": "S3",
+      "household": "FAM29-1",
+      "start": "2026-06-03",
+      "end": "2026-06-07",
+      "load": "normal"
+    },
+    {
+      "id": "B29-5",
+      "chair": "C29",
+      "station": "S3",
+      "household": "FAM29-2",
+      "start": "2026-06-10",
+      "end": "2026-06-14",
+      "load": "wet"
+    },
+    {
+      "id": "B29-6",
+      "chair": "C29",
+      "station": "S3",
+      "household": "FAM29-0",
+      "start": "2026-06-17",
+      "end": "2026-06-21",
+      "load": "heavy"
+    },
+    {
+      "id": "B29-7",
+      "chair": "C29",
+      "station": "S3",
+      "household": "FAM29-1",
+      "start": "2026-06-24",
+      "end": "2026-06-28",
+      "load": "normal"
+    },
+    {
+      "id": "B30-0",
+      "chair": "C30",
+      "station": "S1",
+      "household": "FAM30-0",
+      "start": "2026-05-04",
+      "end": "2026-05-07",
+      "load": "normal"
+    },
+    {
+      "id": "B30-1",
+      "chair": "C30",
+      "station": "S1",
+      "household": "FAM30-1",
+      "start": "2026-05-11",
+      "end": "2026-05-14",
+      "load": "wet"
+    },
+    {
+      "id": "B30-2",
+      "chair": "C30",
+      "station": "S1",
+      "household": "FAM30-2",
+      "start": "2026-05-18",
+      "end": "2026-05-21",
+      "load": "heavy"
+    },
+    {
+      "id": "B30-3",
+      "chair": "C30",
+      "station": "S1",
+      "household": "FAM30-0",
+      "start": "2026-05-25",
+      "end": "2026-05-28",
+      "load": "normal"
+    },
+    {
+      "id": "B30-4",
+      "chair": "C30",
+      "station": "S1",
+      "household": "FAM30-1",
+      "start": "2026-06-01",
+      "end": "2026-06-04",
+      "load": "wet"
+    },
+    {
+      "id": "B30-5",
+      "chair": "C30",
+      "station": "S1",
+      "household": "FAM30-2",
+      "start": "2026-06-08",
+      "end": "2026-06-11",
+      "load": "heavy"
+    },
+    {
+      "id": "B30-6",
+      "chair": "C30",
+      "station": "S1",
+      "household": "FAM30-0",
+      "start": "2026-06-15",
+      "end": "2026-06-18",
+      "load": "normal"
+    },
+    {
+      "id": "B30-7",
+      "chair": "C30",
+      "station": "S1",
+      "household": "FAM30-1",
+      "start": "2026-06-22",
+      "end": "2026-06-25",
+      "load": "wet"
+    }
+  ]
+}

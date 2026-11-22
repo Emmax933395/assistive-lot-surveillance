@@ -1,0 +1,310 @@
+{
+  "fields": [
+    "part",
+    "kind",
+    "lot"
+  ],
+  "key": "part",
+  "rows": [
+    {
+      "part": "H01",
+      "kind": "foot",
+      "lot": "L-A"
+    },
+    {
+      "part": "H02",
+      "kind": "foot",
+      "lot": "L-A"
+    },
+    {
+      "part": "H03",
+      "kind": "foot",
+      "lot": "L-A"
+    },
+    {
+      "part": "H04",
+      "kind": "foot",
+      "lot": "L-A"
+    },
+    {
+      "part": "H05",
+      "kind": "foot",
+      "lot": "L-A"
+    },
+    {
+      "part": "H06",
+      "kind": "foot",
+      "lot": "L-A"
+    },
+    {
+      "part": "H07",
+      "kind": "foot",
+      "lot": "L-A"
+    },
+    {
+      "part": "H08",
+      "kind": "foot",
+      "lot": "L-A"
+    },
+    {
+      "part": "H09",
+      "kind": "foot",
+      "lot": "L-A"
+    },
+    {
+      "part": "H10",
+      "kind": "foot",
+      "lot": "L-B"
+    },
+    {
+      "part": "H11",
+      "kind": "foot",
+      "lot": "L-B"
+    },
+    {
+      "part": "H12",
+      "kind": "foot",
+      "lot": "L-B"
+    },
+    {
+      "part": "H13",
+      "kind": "foot",
+      "lot": "L-B"
+    },
+    {
+      "part": "H14",
+      "kind": "foot",
+      "lot": "L-B"
+    },
+    {
+      "part": "H15",
+      "kind": "foot",
+      "lot": "L-B"
+    },
+    {
+      "part": "H16",
+      "kind": "foot",
+      "lot": "L-B"
+    },
+    {
+      "part": "H17",
+      "kind": "foot",
+      "lot": "L-B"
+    },
+    {
+      "part": "H18",
+      "kind": "foot",
+      "lot": "L-B"
+    },
+    {
+      "part": "H19",
+      "kind": "foot",
+      "lot": "L-B"
+    },
+    {
+      "part": "H20",
+      "kind": "foot",
+      "lot": "L-C"
+    },
+    {
+      "part": "H21",
+      "kind": "foot",
+      "lot": "L-C"
+    },
+    {
+      "part": "H22",
+      "kind": "foot",
+      "lot": "L-C"
+    },
+    {
+      "part": "H23",
+      "kind": "foot",
+      "lot": "L-C"
+    },
+    {
+      "part": "H24",
+      "kind": "foot",
+      "lot": "L-C"
+    },
+    {
+      "part": "H25",
+      "kind": "foot",
+      "lot": "L-C"
+    },
+    {
+      "part": "H26",
+      "kind": "foot",
+      "lot": "L-C"
+    },
+    {
+      "part": "H27",
+      "kind": "foot",
+      "lot": "L-C"
+    },
+    {
+      "part": "H28",
+      "kind": "foot",
+      "lot": "L-C"
+    },
+    {
+      "part": "H29",
+      "kind": "foot",
+      "lot": "L-C"
+    },
+    {
+      "part": "H30",
+      "kind": "foot",
+      "lot": "L-C"
+    },
+    {
+      "part": "F01",
+      "kind": "frame",
+      "lot": "F-Y"
+    },
+    {
+      "part": "F02",
+      "kind": "frame",
+      "lot": "F-Y"
+    },
+    {
+      "part": "F03",
+      "kind": "frame",
+      "lot": "F-X"
+    },
+    {
+      "part": "F04",
+      "kind": "frame",
+      "lot": "F-Y"
+    },
+    {
+      "part": "F05",
+      "kind": "frame",
+      "lot": "F-Y"
+    },
+    {
+      "part": "F06",
+      "kind": "frame",
+      "lot": "F-X"
+    },
+    {
+      "part": "F07",
+      "kind": "frame",
+      "lot": "F-Y"
+    },
+    {
+      "part": "F08",
+      "kind": "frame",
+      "lot": "F-Y"
+    },
+    {
+      "part": "F09",
+      "kind": "frame",
+      "lot": "F-X"
+    },
+    {
+      "part": "F10",
+      "kind": "frame",
+      "lot": "F-Y"
+    },
+    {
+      "part": "F11",
+      "kind": "frame",
+      "lot": "F-Y"
+    },
+    {
+      "part": "F12",
+      "kind": "frame",
+      "lot": "F-X"
+    },
+    {
+      "part": "F13",
+      "kind": "frame",
+      "lot": "F-Y"
+    },
+    {
+      "part": "F14",
+      "kind": "frame",
+      "lot": "F-Y"
+    },
+    {
+      "part": "F15",
+      "kind": "frame",
+      "lot": "F-X"
+    },
+    {
+      "part": "F16",
+      "kind": "frame",
+      "lot": "F-Y"
+    },
+    {
+      "part": "F17",
+      "kind": "frame",
+      "lot": "F-Y"
+    },
+    {
+      "part": "F18",
+      "kind": "frame",
+      "lot": "F-X"
+    },
+    {
+      "part": "F19",
+      "kind": "frame",
+      "lot": "F-Y"
+    },
+    {
+      "part": "F20",
+      "kind": "frame",
+      "lot": "F-Y"
+    },
+    {
+      "part": "F21",
+      "kind": "frame",
+      "lot": "F-X"
+    },
+    {
+      "part": "F22",
+      "kind": "frame",
+      "lot": "F-Y"
+    },
+    {
+      "part": "F23",
+      "kind": "frame",
+      "lot": "F-Y"
+    },
+    {
+      "part": "F24",
+      "kind": "frame",
+      "lot": "F-X"
+    },
+    {
+      "part": "F25",
+      "kind": "frame",
+      "lot": "F-Y"
+    },
+    {
+      "part": "F26",
+      "kind": "frame",
+      "lot": "F-Y"
+    },
+    {
+      "part": "F27",
+      "kind": "frame",
+      "lot": "F-X"
+    },
+    {
+      "part": "F28",
+      "kind": "frame",
+      "lot": "F-Y"
+    },
+    {
+      "part": "F29",
+      "kind": "frame",
+      "lot": "F-Y"
+    },
+    {
+      "part": "F30",
+      "kind": "frame",
+      "lot": "F-X"
+    }
+  ]
+}

@@ -1,0 +1,501 @@
+{
+  "fields": [
+    "id",
+    "chair",
+    "part",
+    "valid_from",
+    "valid_to",
+    "evidence"
+  ],
+  "key": "id",
+  "rows": [
+    {
+      "id": "C01-H01",
+      "chair": "C01",
+      "part": "H01",
+      "valid_from": "2026-05-01",
+      "valid_to": "2026-06-10",
+      "evidence": "confirmed"
+    },
+    {
+      "id": "C02-H01",
+      "chair": "C02",
+      "part": "H01",
+      "valid_from": "2026-06-10",
+      "valid_to": "2026-06-12",
+      "evidence": "confirmed"
+    },
+    {
+      "id": "C02-H18",
+      "chair": "C02",
+      "part": "H18",
+      "valid_from": "2026-06-12",
+      "valid_to": "",
+      "evidence": "confirmed"
+    },
+    {
+      "id": "C03-H10",
+      "chair": "C03",
+      "part": "H10",
+      "valid_from": "2026-05-01",
+      "valid_to": "",
+      "evidence": "candidate"
+    },
+    {
+      "id": "C04-H04",
+      "chair": "C04",
+      "part": "H04",
+      "valid_from": "2026-05-01",
+      "valid_to": "",
+      "evidence": "confirmed"
+    },
+    {
+      "id": "C05-H05",
+      "chair": "C05",
+      "part": "H05",
+      "valid_from": "2026-05-01",
+      "valid_to": "",
+      "evidence": "confirmed"
+    },
+    {
+      "id": "C06-H06",
+      "chair": "C06",
+      "part": "H06",
+      "valid_from": "2026-05-01",
+      "valid_to": "",
+      "evidence": "confirmed"
+    },
+    {
+      "id": "C07-H07",
+      "chair": "C07",
+      "part": "H07",
+      "valid_from": "2026-05-01",
+      "valid_to": "",
+      "evidence": "confirmed"
+    },
+    {
+      "id": "C08-H08",
+      "chair": "C08",
+      "part": "H08",
+      "valid_from": "2026-05-01",
+      "valid_to": "",
+      "evidence": "confirmed"
+    },
+    {
+      "id": "C09-H09",
+      "chair": "C09",
+      "part": "H09",
+      "valid_from": "2026-05-01",
+      "valid_to": "",
+      "evidence": "confirmed"
+    },
+    {
+      "id": "C10-H10",
+      "chair": "C10",
+      "part": "H10",
+      "valid_from": "2026-05-01",
+      "valid_to": "",
+      "evidence": "confirmed"
+    },
+    {
+      "id": "C11-H11",
+      "chair": "C11",
+      "part": "H11",
+      "valid_from": "2026-05-01",
+      "valid_to": "",
+      "evidence": "confirmed"
+    },
+    {
+      "id": "C12-H12",
+      "chair": "C12",
+      "part": "H12",
+      "valid_from": "2026-05-01",
+      "valid_to": "",
+      "evidence": "confirmed"
+    },
+    {
+      "id": "C13-H13",
+      "chair": "C13",
+      "part": "H13",
+      "valid_from": "2026-05-01",
+      "valid_to": "",
+      "evidence": "confirmed"
+    },
+    {
+      "id": "C14-H14",
+      "chair": "C14",
+      "part": "H14",
+      "valid_from": "2026-05-01",
+      "valid_to": "",
+      "evidence": "confirmed"
+    },
+    {
+      "id": "C15-H15",
+      "chair": "C15",
+      "part": "H15",
+      "valid_from": "2026-05-01",
+      "valid_to": "",
+      "evidence": "confirmed"
+    },
+    {
+      "id": "C16-H16",
+      "chair": "C16",
+      "part": "H16",
+      "valid_from": "2026-05-01",
+      "valid_to": "",
+      "evidence": "confirmed"
+    },
+    {
+      "id": "C17-H17",
+      "chair": "C17",
+      "part": "H17",
+      "valid_from": "2026-05-01",
+      "valid_to": "",
+      "evidence": "confirmed"
+    },
+    {
+      "id": "C18-H18",
+      "chair": "C18",
+      "part": "H18",
+      "valid_from": "2026-05-01",
+      "valid_to": "2026-06-12",
+      "evidence": "confirmed"
+    },
+    {
+      "id": "C19-H19",
+      "chair": "C19",
+      "part": "H19",
+      "valid_from": "2026-05-01",
+      "valid_to": "",
+      "evidence": "confirmed"
+    },
+    {
+      "id": "C20-H20",
+      "chair": "C20",
+      "part": "H20",
+      "valid_from": "2026-05-01",
+      "valid_to": "",
+      "evidence": "confirmed"
+    },
+    {
+      "id": "C21-H21",
+      "chair": "C21",
+      "part": "H21",
+      "valid_from": "2026-05-01",
+      "valid_to": "",
+      "evidence": "confirmed"
+    },
+    {
+      "id": "C22-H22",
+      "chair": "C22",
+      "part": "H22",
+      "valid_from": "2026-05-01",
+      "valid_to": "",
+      "evidence": "confirmed"
+    },
+    {
+      "id": "C23-H23",
+      "chair": "C23",
+      "part": "H23",
+      "valid_from": "2026-05-01",
+      "valid_to": "",
+      "evidence": "confirmed"
+    },
+    {
+      "id": "C24-H24",
+      "chair": "C24",
+      "part": "H24",
+      "valid_from": "2026-05-01",
+      "valid_to": "",
+      "evidence": "confirmed"
+    },
+    {
+      "id": "C25-H25",
+      "chair": "C25",
+      "part": "H25",
+      "valid_from": "2026-05-01",
+      "valid_to": "",
+      "evidence": "confirmed"
+    },
+    {
+      "id": "C26-H26",
+      "chair": "C26",
+      "part": "H26",
+      "valid_from": "2026-05-01",
+      "valid_to": "",
+      "evidence": "confirmed"
+    },
+    {
+      "id": "C27-H27",
+      "chair": "C27",
+      "part": "H27",
+      "valid_from": "2026-05-01",
+      "valid_to": "",
+      "evidence": "confirmed"
+    },
+    {
+      "id": "C28-H28",
+      "chair": "C28",
+      "part": "H28",
+      "valid_from": "2026-05-01",
+      "valid_to": "",
+      "evidence": "confirmed"
+    },
+    {
+      "id": "C29-H29",
+      "chair": "C29",
+      "part": "H29",
+      "valid_from": "2026-05-01",
+      "valid_to": "",
+      "evidence": "confirmed"
+    },
+    {
+      "id": "C30-H30",
+      "chair": "C30",
+      "part": "H30",
+      "valid_from": "2026-05-01",
+      "valid_to": "",
+      "evidence": "confirmed"
+    },
+    {
+      "id": "G01",
+      "chair": "C01",
+      "part": "F01",
+      "valid_from": "2026-05-01",
+      "valid_to": "",
+      "evidence": "confirmed"
+    },
+    {
+      "id": "G02",
+      "chair": "C02",
+      "part": "F02",
+      "valid_from": "2026-05-01",
+      "valid_to": "",
+      "evidence": "confirmed"
+    },
+    {
+      "id": "G03",
+      "chair": "C03",
+      "part": "F03",
+      "valid_from": "2026-05-01",
+      "valid_to": "",
+      "evidence": "confirmed"
+    },
+    {
+      "id": "G04",
+      "chair": "C04",
+      "part": "F04",
+      "valid_from": "2026-05-01",
+      "valid_to": "",
+      "evidence": "confirmed"
+    },
+    {
+      "id": "G05",
+      "chair": "C05",
+      "part": "F05",
+      "valid_from": "2026-05-01",
+      "valid_to": "",
+      "evidence": "confirmed"
+    },
+    {
+      "id": "G06",
+      "chair": "C06",
+      "part": "F06",
+      "valid_from": "2026-05-01",
+      "valid_to": "",
+      "evidence": "confirmed"
+    },
+    {
+      "id": "G07",
+      "chair": "C07",
+      "part": "F07",
+      "valid_from": "2026-05-01",
+      "valid_to": "",
+      "evidence": "confirmed"
+    },
+    {
+      "id": "G08",
+      "chair": "C08",
+      "part": "F08",
+      "valid_from": "2026-05-01",
+      "valid_to": "",
+      "evidence": "confirmed"
+    },
+    {
+      "id": "G09",
+      "chair": "C09",
+      "part": "F09",
+      "valid_from": "2026-05-01",
+      "valid_to": "",
+      "evidence": "confirmed"
+    },
+    {
+      "id": "G10",
+      "chair": "C10",
+      "part": "F10",
+      "valid_from": "2026-05-01",
+      "valid_to": "",
+      "evidence": "confirmed"
+    },
+    {
+      "id": "G11",
+      "chair": "C11",
+      "part": "F11",
+      "valid_from": "2026-05-01",
+      "valid_to": "",
+      "evidence": "confirmed"
+    },
+    {
+      "id": "G12",
+      "chair": "C12",
+      "part": "F12",
+      "valid_from": "2026-05-01",
+      "valid_to": "",
+      "evidence": "confirmed"
+    },
+    {
+      "id": "G13",
+      "chair": "C13",
+      "part": "F13",
+      "valid_from": "2026-05-01",
+      "valid_to": "",
+      "evidence": "confirmed"
+    },
+    {
+      "id": "G14",
+      "chair": "C14",
+      "part": "F14",
+      "valid_from": "2026-05-01",
+      "valid_to": "",
+      "evidence": "confirmed"
+    },
+    {
+      "id": "G15",
+      "chair": "C15",
+      "part": "F15",
+      "valid_from": "2026-05-01",
+      "valid_to": "",
+      "evidence": "confirmed"
+    },
+    {
+      "id": "G16",
+      "chair": "C16",
+      "part": "F16",
+      "valid_from": "2026-05-01",
+      "valid_to": "",
+      "evidence": "confirmed"
+    },
+    {
+      "id": "G17",
+      "chair": "C17",
+      "part": "F17",
+      "valid_from": "2026-05-01",
+      "valid_to": "",
+      "evidence": "confirmed"
+    },
+    {
+      "id": "G18",
+      "chair": "C18",
+      "part": "F18",
+      "valid_from": "2026-05-01",
+      "valid_to": "",
+      "evidence": "confirmed"
+    },
+    {
+      "id": "G19",
+      "chair": "C19",
+      "part": "F19",
+      "valid_from": "2026-05-01",
+      "valid_to": "",
+      "evidence": "confirmed"
+    },
+    {
+      "id": "G20",
+      "chair": "C20",
+      "part": "F20",
+      "valid_from": "2026-05-01",
+      "valid_to": "",
+      "evidence": "confirmed"
+    },
+    {
+      "id": "G21",
+      "chair": "C21",
+      "part": "F21",
+      "valid_from": "2026-05-01",
+      "valid_to": "",
+      "evidence": "confirmed"
+    },
+    {
+      "id": "G22",
+      "chair": "C22",
+      "part": "F22",
+      "valid_from": "2026-05-01",
+      "valid_to": "",
+      "evidence": "confirmed"
+    },
+    {
+      "id": "G23",
+      "chair": "C23",
+      "part": "F23",
+      "valid_from": "2026-05-01",
+      "valid_to": "",
+      "evidence": "confirmed"
+    },
+    {
+      "id": "G24",
+      "chair": "C24",
+      "part": "F24",
+      "valid_from": "2026-05-01",
+      "valid_to": "",
+      "evidence": "confirmed"
+    },
+    {
+      "id": "G25",
+      "chair": "C25",
+      "part": "F25",
+      "valid_from": "2026-05-01",
+      "valid_to": "",
+      "evidence": "confirmed"
+    },
+    {
+      "id": "G26",
+      "chair": "C26",
+      "part": "F26",
+      "valid_from": "2026-05-01",
+      "valid_to": "",
+      "evidence": "confirmed"
+    },
+    {
+      "id": "G27",
+      "chair": "C27",
+      "part": "F27",
+      "valid_from": "2026-05-01",
+      "valid_to": "",
+      "evidence": "confirmed"
+    },
+    {
+      "id": "G28",
+      "chair": "C28",
+      "part": "F28",
+      "valid_from": "2026-05-01",
+      "valid_to": "",
+      "evidence": "confirmed"
+    },
+    {
+      "id": "G29",
+      "chair": "C29",
+      "part": "F29",
+      "valid_from": "2026-05-01",
+      "valid_to": "",
+      "evidence": "confirmed"
+    },
+    {
+      "id": "G30",
+      "chair": "C30",
+      "part": "F30",
+      "valid_from": "2026-05-01",
+      "valid_to": "",
+      "evidence": "confirmed"
+    }
+  ]
+}

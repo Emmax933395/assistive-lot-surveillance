@@ -1,0 +1,1517 @@
+{
+  "fields": [
+    "id",
+    "loan",
+    "at",
+    "finding",
+    "reason"
+  ],
+  "key": "id",
+  "rows": [
+    {
+      "id": "I-B01-0",
+      "loan": "B01-0",
+      "at": "2026-05-10",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B01-1",
+      "loan": "B01-1",
+      "at": "2026-05-18",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B01-2",
+      "loan": "B01-2",
+      "at": "2026-05-26",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B01-3",
+      "loan": "B01-3",
+      "at": "2026-06-03",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B01-4",
+      "loan": "B01-4",
+      "at": "2026-06-06",
+      "finding": "loose",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B01-6",
+      "loan": "B01-6",
+      "at": "2026-06-22",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B01-7",
+      "loan": "B01-7",
+      "at": "2026-06-30",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B02-0",
+      "loan": "B02-0",
+      "at": "2026-05-11",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B02-1",
+      "loan": "B02-1",
+      "at": "2026-05-19",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B02-2",
+      "loan": "B02-2",
+      "at": "2026-05-27",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B02-3",
+      "loan": "B02-3",
+      "at": "2026-05-30",
+      "finding": "loose",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B02-4",
+      "loan": "B02-4",
+      "at": "2026-06-07",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B02-5",
+      "loan": "B02-5",
+      "at": "2026-06-15",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B02-6",
+      "loan": "B02-6",
+      "at": "2026-06-23",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B03-0",
+      "loan": "B03-0",
+      "at": "2026-05-11",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B03-1",
+      "loan": "B03-1",
+      "at": "2026-05-19",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B03-2",
+      "loan": "B03-2",
+      "at": "2026-05-22",
+      "finding": "loose",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B03-3",
+      "loan": "B03-3",
+      "at": "2026-05-30",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B03-5",
+      "loan": "B03-5",
+      "at": "2026-06-15",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B03-6",
+      "loan": "B03-6",
+      "at": "2026-06-23",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B03-7",
+      "loan": "B03-7",
+      "at": "2026-06-26",
+      "finding": "loose",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B04-0",
+      "loan": "B04-0",
+      "at": "2026-05-12",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B04-1",
+      "loan": "B04-1",
+      "at": "2026-05-15",
+      "finding": "loose",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B04-2",
+      "loan": "B04-2",
+      "at": "2026-05-23",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B04-3",
+      "loan": "B04-3",
+      "at": "2026-05-31",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B04-4",
+      "loan": "B04-4",
+      "at": "2026-06-08",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B04-5",
+      "loan": "B04-5",
+      "at": "2026-06-16",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B04-6",
+      "loan": "B04-6",
+      "at": "2026-06-19",
+      "finding": "loose",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B04-7",
+      "loan": "B04-7",
+      "at": "2026-06-27",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B05-0",
+      "loan": "B05-0",
+      "at": "2026-05-10",
+      "finding": "loose",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B05-1",
+      "loan": "B05-1",
+      "at": "2026-05-18",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B05-2",
+      "loan": "B05-2",
+      "at": "2026-05-26",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B05-4",
+      "loan": "B05-4",
+      "at": "2026-06-11",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B05-5",
+      "loan": "B05-5",
+      "at": "2026-06-14",
+      "finding": "loose",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B05-6",
+      "loan": "B05-6",
+      "at": "2026-06-22",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B06-0",
+      "loan": "B06-0",
+      "at": "2026-05-08",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B06-1",
+      "loan": "B06-1",
+      "at": "2026-05-16",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B06-2",
+      "loan": "B06-2",
+      "at": "2026-05-24",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B06-3",
+      "loan": "B06-3",
+      "at": "2026-06-01",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B06-4",
+      "loan": "B06-4",
+      "at": "2026-06-04",
+      "finding": "loose",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B06-5",
+      "loan": "B06-5",
+      "at": "2026-06-12",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B06-6",
+      "loan": "B06-6",
+      "at": "2026-06-20",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B06-7",
+      "loan": "B06-7",
+      "at": "2026-06-28",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B07-0",
+      "loan": "B07-0",
+      "at": "2026-05-11",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B07-1",
+      "loan": "B07-1",
+      "at": "2026-05-19",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B07-3",
+      "loan": "B07-3",
+      "at": "2026-05-30",
+      "finding": "loose",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B07-4",
+      "loan": "B07-4",
+      "at": "2026-06-07",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B07-5",
+      "loan": "B07-5",
+      "at": "2026-06-15",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B07-6",
+      "loan": "B07-6",
+      "at": "2026-06-23",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B07-7",
+      "loan": "B07-7",
+      "at": "2026-07-01",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B08-0",
+      "loan": "B08-0",
+      "at": "2026-05-12",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B08-1",
+      "loan": "B08-1",
+      "at": "2026-05-20",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B08-2",
+      "loan": "B08-2",
+      "at": "2026-05-23",
+      "finding": "loose",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B08-3",
+      "loan": "B08-3",
+      "at": "2026-05-31",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B08-4",
+      "loan": "B08-4",
+      "at": "2026-06-08",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B08-5",
+      "loan": "B08-5",
+      "at": "2026-06-16",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B08-6",
+      "loan": "B08-6",
+      "at": "2026-06-24",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B09-0",
+      "loan": "B09-0",
+      "at": "2026-05-12",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B09-2",
+      "loan": "B09-2",
+      "at": "2026-05-23",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B09-3",
+      "loan": "B09-3",
+      "at": "2026-05-31",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B09-4",
+      "loan": "B09-4",
+      "at": "2026-06-08",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B09-5",
+      "loan": "B09-5",
+      "at": "2026-06-16",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B09-6",
+      "loan": "B09-6",
+      "at": "2026-06-19",
+      "finding": "loose",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B09-7",
+      "loan": "B09-7",
+      "at": "2026-06-27",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B10-0",
+      "loan": "B10-0",
+      "at": "2026-05-08",
+      "finding": "loose",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B10-1",
+      "loan": "B10-1",
+      "at": "2026-05-16",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B10-2",
+      "loan": "B10-2",
+      "at": "2026-05-24",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B10-3",
+      "loan": "B10-3",
+      "at": "2026-06-01",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B10-4",
+      "loan": "B10-4",
+      "at": "2026-06-09",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B10-5",
+      "loan": "B10-5",
+      "at": "2026-06-12",
+      "finding": "loose",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B10-7",
+      "loan": "B10-7",
+      "at": "2026-06-28",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B11-1",
+      "loan": "B11-1",
+      "at": "2026-05-19",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B11-2",
+      "loan": "B11-2",
+      "at": "2026-05-27",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B11-3",
+      "loan": "B11-3",
+      "at": "2026-06-04",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B11-4",
+      "loan": "B11-4",
+      "at": "2026-06-07",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B11-5",
+      "loan": "B11-5",
+      "at": "2026-06-15",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B11-6",
+      "loan": "B11-6",
+      "at": "2026-06-23",
+      "finding": "loose",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B11-7",
+      "loan": "B11-7",
+      "at": "2026-07-01",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B12-0",
+      "loan": "B12-0",
+      "at": "2026-05-09",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B12-1",
+      "loan": "B12-1",
+      "at": "2026-05-17",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B12-2",
+      "loan": "B12-2",
+      "at": "2026-05-25",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B12-3",
+      "loan": "B12-3",
+      "at": "2026-05-28",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B12-4",
+      "loan": "B12-4",
+      "at": "2026-06-05",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B12-6",
+      "loan": "B12-6",
+      "at": "2026-06-21",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B12-7",
+      "loan": "B12-7",
+      "at": "2026-06-29",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B13-0",
+      "loan": "B13-0",
+      "at": "2026-05-12",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B13-1",
+      "loan": "B13-1",
+      "at": "2026-05-20",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B13-2",
+      "loan": "B13-2",
+      "at": "2026-05-23",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B13-3",
+      "loan": "B13-3",
+      "at": "2026-05-31",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B13-4",
+      "loan": "B13-4",
+      "at": "2026-06-08",
+      "finding": "loose",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B13-5",
+      "loan": "B13-5",
+      "at": "2026-06-16",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B13-6",
+      "loan": "B13-6",
+      "at": "2026-06-24",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B13-7",
+      "loan": "B13-7",
+      "at": "2026-06-27",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B14-0",
+      "loan": "B14-0",
+      "at": "2026-05-13",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B14-1",
+      "loan": "B14-1",
+      "at": "2026-05-16",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B14-2",
+      "loan": "B14-2",
+      "at": "2026-05-24",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B14-3",
+      "loan": "B14-3",
+      "at": "2026-06-01",
+      "finding": "loose",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B14-5",
+      "loan": "B14-5",
+      "at": "2026-06-17",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B14-6",
+      "loan": "B14-6",
+      "at": "2026-06-20",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B15-0",
+      "loan": "B15-0",
+      "at": "2026-05-08",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B15-1",
+      "loan": "B15-1",
+      "at": "2026-05-16",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B15-2",
+      "loan": "B15-2",
+      "at": "2026-05-24",
+      "finding": "loose",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B15-3",
+      "loan": "B15-3",
+      "at": "2026-06-01",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B15-4",
+      "loan": "B15-4",
+      "at": "2026-06-09",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B15-5",
+      "loan": "B15-5",
+      "at": "2026-06-12",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B15-6",
+      "loan": "B15-6",
+      "at": "2026-06-20",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B15-7",
+      "loan": "B15-7",
+      "at": "2026-06-28",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B16-0",
+      "loan": "B16-0",
+      "at": "2026-05-09",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B16-1",
+      "loan": "B16-1",
+      "at": "2026-05-17",
+      "finding": "loose",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B16-2",
+      "loan": "B16-2",
+      "at": "2026-05-25",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B16-4",
+      "loan": "B16-4",
+      "at": "2026-06-05",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B16-5",
+      "loan": "B16-5",
+      "at": "2026-06-13",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B16-6",
+      "loan": "B16-6",
+      "at": "2026-06-21",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B16-7",
+      "loan": "B16-7",
+      "at": "2026-06-29",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B17-0",
+      "loan": "B17-0",
+      "at": "2026-05-12",
+      "finding": "loose",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B17-1",
+      "loan": "B17-1",
+      "at": "2026-05-20",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B17-2",
+      "loan": "B17-2",
+      "at": "2026-05-28",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B17-3",
+      "loan": "B17-3",
+      "at": "2026-05-31",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B17-4",
+      "loan": "B17-4",
+      "at": "2026-06-08",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B17-5",
+      "loan": "B17-5",
+      "at": "2026-06-16",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B17-6",
+      "loan": "B17-6",
+      "at": "2026-06-24",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B17-7",
+      "loan": "B17-7",
+      "at": "2026-07-02",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B18-0",
+      "loan": "B18-0",
+      "at": "2026-05-10",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B18-1",
+      "loan": "B18-1",
+      "at": "2026-05-18",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B18-3",
+      "loan": "B18-3",
+      "at": "2026-05-29",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B18-4",
+      "loan": "B18-4",
+      "at": "2026-06-06",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B18-5",
+      "loan": "B18-5",
+      "at": "2026-06-14",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B18-6",
+      "loan": "B18-6",
+      "at": "2026-06-22",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B18-7",
+      "loan": "B18-7",
+      "at": "2026-06-25",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B19-0",
+      "loan": "B19-0",
+      "at": "2026-05-13",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B19-1",
+      "loan": "B19-1",
+      "at": "2026-05-16",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B19-2",
+      "loan": "B19-2",
+      "at": "2026-05-24",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B19-3",
+      "loan": "B19-3",
+      "at": "2026-06-01",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B19-4",
+      "loan": "B19-4",
+      "at": "2026-06-09",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B19-5",
+      "loan": "B19-5",
+      "at": "2026-06-17",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B19-6",
+      "loan": "B19-6",
+      "at": "2026-06-20",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B20-0",
+      "loan": "B20-0",
+      "at": "2026-05-09",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B20-2",
+      "loan": "B20-2",
+      "at": "2026-05-25",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B20-3",
+      "loan": "B20-3",
+      "at": "2026-06-02",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B20-4",
+      "loan": "B20-4",
+      "at": "2026-06-10",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B20-5",
+      "loan": "B20-5",
+      "at": "2026-06-13",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B20-6",
+      "loan": "B20-6",
+      "at": "2026-06-21",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B20-7",
+      "loan": "B20-7",
+      "at": "2026-06-29",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B21-0",
+      "loan": "B21-0",
+      "at": "2026-05-09",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B21-1",
+      "loan": "B21-1",
+      "at": "2026-05-17",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B21-2",
+      "loan": "B21-2",
+      "at": "2026-05-25",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B21-3",
+      "loan": "B21-3",
+      "at": "2026-06-02",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B21-4",
+      "loan": "B21-4",
+      "at": "2026-06-05",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B21-5",
+      "loan": "B21-5",
+      "at": "2026-06-13",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B21-7",
+      "loan": "B21-7",
+      "at": "2026-06-29",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B22-1",
+      "loan": "B22-1",
+      "at": "2026-05-18",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B22-2",
+      "loan": "B22-2",
+      "at": "2026-05-26",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B22-3",
+      "loan": "B22-3",
+      "at": "2026-05-29",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B22-4",
+      "loan": "B22-4",
+      "at": "2026-06-06",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B22-5",
+      "loan": "B22-5",
+      "at": "2026-06-14",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B22-7",
+      "loan": "B22-7",
+      "at": "2026-06-30",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B23-0",
+      "loan": "B23-0",
+      "at": "2026-05-13",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B23-1",
+      "loan": "B23-1",
+      "at": "2026-05-21",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B23-2",
+      "loan": "B23-2",
+      "at": "2026-05-24",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B23-3",
+      "loan": "B23-3",
+      "at": "2026-06-01",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B23-4",
+      "loan": "B23-4",
+      "at": "2026-06-09",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B23-6",
+      "loan": "B23-6",
+      "at": "2026-06-25",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B23-7",
+      "loan": "B23-7",
+      "at": "2026-06-28",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B24-0",
+      "loan": "B24-0",
+      "at": "2026-05-11",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B24-1",
+      "loan": "B24-1",
+      "at": "2026-05-14",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B24-2",
+      "loan": "B24-2",
+      "at": "2026-05-22",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B24-3",
+      "loan": "B24-3",
+      "at": "2026-05-30",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B24-4",
+      "loan": "B24-4",
+      "at": "2026-06-07",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B24-5",
+      "loan": "B24-5",
+      "at": "2026-06-15",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B24-6",
+      "loan": "B24-6",
+      "at": "2026-06-18",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B24-7",
+      "loan": "B24-7",
+      "at": "2026-06-26",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B25-0",
+      "loan": "B25-0",
+      "at": "2026-05-09",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B25-1",
+      "loan": "B25-1",
+      "at": "2026-05-17",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B25-2",
+      "loan": "B25-2",
+      "at": "2026-05-25",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B25-3",
+      "loan": "B25-3",
+      "at": "2026-06-02",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B25-5",
+      "loan": "B25-5",
+      "at": "2026-06-13",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B25-6",
+      "loan": "B25-6",
+      "at": "2026-06-21",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B25-7",
+      "loan": "B25-7",
+      "at": "2026-06-29",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B26-0",
+      "loan": "B26-0",
+      "at": "2026-05-10",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B26-1",
+      "loan": "B26-1",
+      "at": "2026-05-18",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B26-2",
+      "loan": "B26-2",
+      "at": "2026-05-26",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B26-3",
+      "loan": "B26-3",
+      "at": "2026-06-03",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B26-4",
+      "loan": "B26-4",
+      "at": "2026-06-06",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B26-5",
+      "loan": "B26-5",
+      "at": "2026-06-14",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B26-6",
+      "loan": "B26-6",
+      "at": "2026-06-22",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B26-7",
+      "loan": "B26-7",
+      "at": "2026-06-30",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B27-0",
+      "loan": "B27-0",
+      "at": "2026-05-10",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B27-1",
+      "loan": "B27-1",
+      "at": "2026-05-18",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B27-2",
+      "loan": "B27-2",
+      "at": "2026-05-26",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B27-4",
+      "loan": "B27-4",
+      "at": "2026-06-06",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B27-5",
+      "loan": "B27-5",
+      "at": "2026-06-14",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B27-6",
+      "loan": "B27-6",
+      "at": "2026-06-22",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B27-7",
+      "loan": "B27-7",
+      "at": "2026-06-30",
+      "finding": "loose",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B28-0",
+      "loan": "B28-0",
+      "at": "2026-05-11",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B28-1",
+      "loan": "B28-1",
+      "at": "2026-05-19",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B28-2",
+      "loan": "B28-2",
+      "at": "2026-05-22",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B28-3",
+      "loan": "B28-3",
+      "at": "2026-05-30",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B28-4",
+      "loan": "B28-4",
+      "at": "2026-06-07",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B28-5",
+      "loan": "B28-5",
+      "at": "2026-06-15",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B28-6",
+      "loan": "B28-6",
+      "at": "2026-06-23",
+      "finding": "loose",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B28-7",
+      "loan": "B28-7",
+      "at": "2026-06-26",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B29-0",
+      "loan": "B29-0",
+      "at": "2026-05-14",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B29-1",
+      "loan": "B29-1",
+      "at": "2026-05-17",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B29-3",
+      "loan": "B29-3",
+      "at": "2026-06-02",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B29-4",
+      "loan": "B29-4",
+      "at": "2026-06-10",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B29-5",
+      "loan": "B29-5",
+      "at": "2026-06-18",
+      "finding": "loose",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B29-6",
+      "loan": "B29-6",
+      "at": "2026-06-21",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B29-7",
+      "loan": "B29-7",
+      "at": "2026-06-29",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B30-0",
+      "loan": "B30-0",
+      "at": "2026-05-07",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B30-1",
+      "loan": "B30-1",
+      "at": "2026-05-15",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B30-2",
+      "loan": "B30-2",
+      "at": "2026-05-23",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B30-3",
+      "loan": "B30-3",
+      "at": "2026-05-31",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B30-4",
+      "loan": "B30-4",
+      "at": "2026-06-08",
+      "finding": "loose",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B30-5",
+      "loan": "B30-5",
+      "at": "2026-06-11",
+      "finding": "intact",
+      "reason": "routine"
+    },
+    {
+      "id": "I-B30-6",
+      "loan": "B30-6",
+      "at": "2026-06-19",
+      "finding": "intact",
+      "reason": "routine"
+    }
+  ]
+}

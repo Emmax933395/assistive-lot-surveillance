@@ -1,0 +1,21 @@
+{
+  "fields": [
+    "id",
+    "followup_days",
+    "min_supported",
+    "review_limit",
+    "false_alarm_budget",
+    "unit_action"
+  ],
+  "key": "id",
+  "rows": [
+    {
+      "id": "QA",
+      "followup_days": "14",
+      "min_supported": "12",
+      "review_limit": "4",
+      "false_alarm_budget": "0.05",
+      "unit_action": "hold"
+    }
+  ]
+}

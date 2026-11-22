@@ -1,0 +1,275 @@
+{
+  "fields": [
+    "id",
+    "loan",
+    "repeat_group",
+    "symptom",
+    "confirmed_kind",
+    "at",
+    "status"
+  ],
+  "key": "id",
+  "rows": [
+    {
+      "id": "R-B01-4",
+      "loan": "B01-4",
+      "repeat_group": "R-B01-4",
+      "symptom": "loose",
+      "confirmed_kind": "foot",
+      "at": "2026-06-07",
+      "status": "confirmed"
+    },
+    {
+      "id": "R-B02-3",
+      "loan": "B02-3",
+      "repeat_group": "R-B02-3",
+      "symptom": "loose",
+      "confirmed_kind": "foot",
+      "at": "2026-05-31",
+      "status": "confirmed"
+    },
+    {
+      "id": "R-B03-2",
+      "loan": "B03-2",
+      "repeat_group": "R-B03-2",
+      "symptom": "loose",
+      "confirmed_kind": "foot",
+      "at": "2026-05-23",
+      "status": "confirmed"
+    },
+    {
+      "id": "R-B03-7",
+      "loan": "B03-7",
+      "repeat_group": "R-B03-7",
+      "symptom": "loose",
+      "confirmed_kind": "foot",
+      "at": "2026-06-27",
+      "status": "pending"
+    },
+    {
+      "id": "R-B04-1",
+      "loan": "B04-1",
+      "repeat_group": "R-B04-1",
+      "symptom": "loose",
+      "confirmed_kind": "foot",
+      "at": "2026-05-16",
+      "status": "confirmed"
+    },
+    {
+      "id": "R-B04-6",
+      "loan": "B04-6",
+      "repeat_group": "R-B04-6",
+      "symptom": "loose",
+      "confirmed_kind": "foot",
+      "at": "2026-06-20",
+      "status": "pending"
+    },
+    {
+      "id": "R-B05-0",
+      "loan": "B05-0",
+      "repeat_group": "R-B05-0",
+      "symptom": "loose",
+      "confirmed_kind": "frame",
+      "at": "2026-05-11",
+      "status": "confirmed"
+    },
+    {
+      "id": "R-B05-5",
+      "loan": "B05-5",
+      "repeat_group": "R-B05-5",
+      "symptom": "loose",
+      "confirmed_kind": "frame",
+      "at": "2026-06-15",
+      "status": "confirmed"
+    },
+    {
+      "id": "R-B06-4",
+      "loan": "B06-4",
+      "repeat_group": "R-B06-4",
+      "symptom": "loose",
+      "confirmed_kind": "foot",
+      "at": "2026-06-05",
+      "status": "confirmed"
+    },
+    {
+      "id": "R-B07-3",
+      "loan": "B07-3",
+      "repeat_group": "R-B07-3",
+      "symptom": "loose",
+      "confirmed_kind": "foot",
+      "at": "2026-05-31",
+      "status": "confirmed"
+    },
+    {
+      "id": "R-B08-2",
+      "loan": "B08-2",
+      "repeat_group": "R-B08-2",
+      "symptom": "loose",
+      "confirmed_kind": "foot",
+      "at": "2026-05-24",
+      "status": "confirmed"
+    },
+    {
+      "id": "R-B08-7",
+      "loan": "B08-7",
+      "repeat_group": "R-B08-7",
+      "symptom": "loose",
+      "confirmed_kind": "foot",
+      "at": "2026-06-28",
+      "status": "pending"
+    },
+    {
+      "id": "R-B09-1",
+      "loan": "B09-1",
+      "repeat_group": "R-B09-1",
+      "symptom": "loose",
+      "confirmed_kind": "foot",
+      "at": "2026-05-16",
+      "status": "confirmed"
+    },
+    {
+      "id": "R-B09-6",
+      "loan": "B09-6",
+      "repeat_group": "R-B09-6",
+      "symptom": "loose",
+      "confirmed_kind": "foot",
+      "at": "2026-06-20",
+      "status": "pending"
+    },
+    {
+      "id": "R-B10-0",
+      "loan": "B10-0",
+      "repeat_group": "R-B10-0",
+      "symptom": "loose",
+      "confirmed_kind": "frame",
+      "at": "2026-05-09",
+      "status": "confirmed"
+    },
+    {
+      "id": "R-B10-5",
+      "loan": "B10-5",
+      "repeat_group": "R-B10-5",
+      "symptom": "loose",
+      "confirmed_kind": "frame",
+      "at": "2026-06-13",
+      "status": "confirmed"
+    },
+    {
+      "id": "R-B11-6",
+      "loan": "B11-6",
+      "repeat_group": "R-B11-6",
+      "symptom": "loose",
+      "confirmed_kind": "foot",
+      "at": "2026-06-22",
+      "status": "pending"
+    },
+    {
+      "id": "R-B12-5",
+      "loan": "B12-5",
+      "repeat_group": "R-B12-5",
+      "symptom": "loose",
+      "confirmed_kind": "foot",
+      "at": "2026-06-12",
+      "status": "confirmed"
+    },
+    {
+      "id": "R-B13-4",
+      "loan": "B13-4",
+      "repeat_group": "R-B13-4",
+      "symptom": "loose",
+      "confirmed_kind": "foot",
+      "at": "2026-06-07",
+      "status": "confirmed"
+    },
+    {
+      "id": "R-B14-3",
+      "loan": "B14-3",
+      "repeat_group": "R-B14-3",
+      "symptom": "loose",
+      "confirmed_kind": "foot",
+      "at": "2026-05-31",
+      "status": "confirmed"
+    },
+    {
+      "id": "R-B15-2",
+      "loan": "B15-2",
+      "repeat_group": "R-B15-2",
+      "symptom": "loose",
+      "confirmed_kind": "frame",
+      "at": "2026-05-23",
+      "status": "confirmed"
+    },
+    {
+      "id": "R-B16-1",
+      "loan": "B16-1",
+      "repeat_group": "R-B16-1",
+      "symptom": "loose",
+      "confirmed_kind": "foot",
+      "at": "2026-05-16",
+      "status": "confirmed"
+    },
+    {
+      "id": "R-B17-0",
+      "loan": "B17-0",
+      "repeat_group": "R-B17-0",
+      "symptom": "loose",
+      "confirmed_kind": "foot",
+      "at": "2026-05-11",
+      "status": "confirmed"
+    },
+    {
+      "id": "R-B27-7",
+      "loan": "B27-7",
+      "repeat_group": "R-B27-7",
+      "symptom": "loose",
+      "confirmed_kind": "foot",
+      "at": "2026-06-27",
+      "status": "pending"
+    },
+    {
+      "id": "R-B28-6",
+      "loan": "B28-6",
+      "repeat_group": "R-B28-6",
+      "symptom": "loose",
+      "confirmed_kind": "foot",
+      "at": "2026-06-20",
+      "status": "pending"
+    },
+    {
+      "id": "R-B29-5",
+      "loan": "B29-5",
+      "repeat_group": "R-B29-5",
+      "symptom": "loose",
+      "confirmed_kind": "foot",
+      "at": "2026-06-15",
+      "status": "confirmed"
+    },
+    {
+      "id": "R-B30-4",
+      "loan": "B30-4",
+      "repeat_group": "R-B30-4",
+      "symptom": "loose",
+      "confirmed_kind": "frame",
+      "at": "2026-06-05",
+      "status": "confirmed"
+    },
+    {
+      "id": "R-repeat",
+      "loan": "B01-4",
+      "repeat_group": "R-B01-4",
+      "symptom": "loose",
+      "confirmed_kind": "foot",
+      "at": "2026-06-12",
+      "status": "confirmed"
+    },
+    {
+      "id": "R-danger",
+      "loan": "B02-7",
+      "repeat_group": "R-danger",
+      "symptom": "fracture",
+      "confirmed_kind": "frame",
+      "at": "2026-06-25",
+      "status": "unit_danger"
+    }
+  ]
+}
