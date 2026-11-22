@@ -10,3 +10,33 @@
 python3 inspect_records.py
 python3 -m unittest discover -s tests -v
 ```
+
+## 分析口径
+
+`quality` 包把交换资料整理成质控与仓库两个视图，口径写在
+[业务口径](docs/analysis.md)。常用命令：
+
+```sh
+# 每批的质控结论与支持范围敏感性
+python3 -m quality --view quality
+
+# 已收足观察、等待复检、缺失批次凭证的分别数量
+python3 -m quality --view status
+
+# 今天哪些整椅应暂停出借（用当下部件与未了检查判断）
+python3 -m quality --view chairs
+
+# 每个暂停批准范围对应的库存、在借与无法定位部件
+python3 -m quality --view holds
+
+# 分析员每周视图：批次/站点/负荷证据、下周分母、单件危险
+python3 -m quality --view weekly
+
+# 一次换件对剩余暂停范围、通知和分母的影响
+python3 -m quality --swap C02 H20 2026-06-26 --as-of 2026-07-02
+
+# 一条装卸补录对定位与统计信号的影响
+python3 -m quality --backfill H02 C03 2026-05-04 2026-06-24
+```
+
+默认分析时点为 2026-11-22，可用 `--as-of` 指定更早的时点复看当时的判断。
